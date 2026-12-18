@@ -5,9 +5,9 @@
 ## Установка
 
 1. Скачайте [TriniStackSetup.exe](https://github.com/djjddjjxnxnd/TriniStack/releases/latest/download/TriniStackSetup.exe).
-2. Запустите файл и выберите папку загрузки.
-3. Если BlueStacks 5.22.102.1003 ещё не установлен, откроется его официальный установщик.
-4. Дождитесь настройки TriniStack, Kitsune Mask и Zygisk.
+2. Запустите файл и выберите папку для Android-диска и установочных файлов.
+3. Установщик сам скачает официальную базу BlueStacks 5.22.102.1003 Pie64.
+4. Дождитесь автоматической настройки TriniStack, Kitsune Mask и Zygisk.
 5. Установите Standoff 2 на открывшейся официальной странице Google Play.
 
 Установщик проверяет SHA-256 загружаемого пакета, исходного `HD-Player.exe`,
@@ -16,7 +16,7 @@
 ## Состав релиза
 
 - `TriniStackSetup.exe` — компактный сетевой установщик.
-- `TriniStack-1.0.0.zip` — проверяемый пакет интерфейса, root-патча и Kitsune Mask.
+- `TriniStack-1.0.1.zip` — проверяемый пакет интерфейса, root-патча и Kitsune Mask.
 
 Пользовательские Android-диски, Google-аккаунты, Android ID и игровые профили
 в релиз не входят.
